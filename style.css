@@ -425,6 +425,8 @@ a-waves .a__line { fill: none; stroke: var(--color-secondary); stroke-width: 1px
    ========================================================== */
 .site-foot { position: relative; z-index: 3; display: flex; justify-content: center; padding: 1.5rem; border-top: 1px solid var(--color-secondary); background: var(--color-primary); }
 .site-foot svg { display: block; width: auto; height: 3rem; fill: var(--color-secondary); }
+.site-beian { position: relative; z-index: 3; display: block; text-align: center; font: 400 12px/1 var(--font-mono); letter-spacing: 0.04em; text-decoration: none; }
+.site-beian:hover { text-decoration: underline; text-underline-offset: 0.25em; }
 
 /* ==========================================================
    OVERLAYS — intro, contrast wipe, scrollbar
